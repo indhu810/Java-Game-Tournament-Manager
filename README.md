@@ -1,91 +1,59 @@
-# 🎮 Java Game Tournament Manager
+# Java Game Tournament Manager
 
-A beginner-friendly **Java console-based mini project** created to practice and combine Core Java concepts through a simple game tournament management system.
+A Core Java mini project for managing game tournament players while practicing OOP, collections, and user input. Includes screenshots and a screen recording of the project.
 
-## 📌 Project Overview
+![Core Java](https://img.shields.io/badge/Core%20Java-blue) ![OOP](https://img.shields.io/badge/OOP-blue) ![Collections](https://img.shields.io/badge/Collections-blue)
 
-The Game Tournament Manager allows players to be added, displayed, searched, and removed while practicing Java classes, objects, constructors, getters/setters, inheritance, method overriding, and collections.
+## 👩‍💻 About the Developer
 
-This project is being developed step by step as part of my Java learning journey.
+**Indhu K** — Aspiring Java Developer, B.E. Computer Science and Engineering student at Meenakshi College of Engineering, Chennai. Currently learning Spring Boot and AWS through hands-on projects.
 
-## ✅ Concepts Practiced
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- AWS Builder Center: https://builder.aws.com/community/@indhucloud10/
 
-* Classes and Objects
-* Constructors
-* `this` keyword
-* Getters and Setters
-* Access Modifiers
-* Inheritance
-* `extends`
-* `super`
-* Method Overriding
-* `ArrayList`
-* `contains()`
-* `remove()`
-* `size()`
-* `Scanner`
-* User Input
-* Debugging and Logical Problem Solving
+## ✨ Features / Highlights
 
-## 🧩 Current Classes
+- Manage game tournament players
+- OOP and collections practice
+- User input handling
+- Screenshots and demo recording included
 
-### `Player`
+## 🛠️ Tech Stack
 
-Stores player information such as:
+| Area | Technology |
+|---|---|
+| Technologies | Core Java, OOP, Collections |
+| Tools | Git, GitHub |
 
-* Player ID
-* Player Name
-* Age
-* Score
+## 📂 Repository Contents
 
-Includes constructor, setter/getter, and player display functionality.
+README, 7 screenshots, and a screen recording. Source code is documented through screenshots/recording in this repo.
 
-### `ProPlayer`
+## 📚 What I Learned
 
-Extends the `Player` class and adds:
+- Building and documenting projects in public on GitHub
+- Practicing Core Java through hands-on work
+- Organizing project files, screenshots, and documentation
 
-* Team Name
+## 🎯 Use Cases
 
-Practices inheritance, `super`, and method overriding.
+- Portfolio evidence of hands-on learning for Java fresher / internship applications
+- Revision material for interviews and concepts
+- Foundation for future, larger projects
 
-### `Tournament`
+## 🚀 Future Improvements
 
-Manages players using an `ArrayList` and provides operations such as:
+- Add more features and cleaner structure as I learn
+- Add run instructions and screenshots where missing
+- Connect with backend/cloud (Spring Boot, AWS) in future versions
 
-* Add players
-* Display players
-* Search players
-* Remove players
+## 📬 Connect With Me
 
-## 🚧 Current Status
+- LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
+- GitHub: https://github.com/indhu810
+- Repository: https://github.com/indhu810/Java-Game-Tournament-Manager
 
-**In Progress**
+---
 
-More features will be added as I continue practicing Java collections and other Core Java concepts.
-
-### Planned Features
-
-* `HashSet` for unique teams
-* `HashMap` for player ID lookup
-* `Queue` for waiting players
-* `Stack` for recent actions
-* `PriorityQueue` for scores
-* `Deque` for match management
-* Exception handling
-* `final` and static blocks
-* Menu-driven program
-
-## ▶️ How to Run
-
-1. Open the project in IntelliJ IDEA or another Java IDE.
-2. Make sure all `.java` files are in the correct project structure.
-3. Run `Main.java`.
-4. Follow the console instructions.
-
-## 🎯 Learning Goal
-
-The main goal of this project is to strengthen my **Core Java fundamentals by building, debugging, and improving a practical mini project step by step.**
-
-## 👩‍💻 Author
-
-**Indhu K**
+⭐ Thank you for visiting this repository!
