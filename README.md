@@ -52,6 +52,7 @@ README, 7 screenshots, and a screen recording. Source code is documented through
 
 - LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
 - GitHub: https://github.com/indhu810
+- Portfolio: https://indhu810.github.io/
 - Repository: https://github.com/indhu810/Java-Game-Tournament-Manager
 
 ---
